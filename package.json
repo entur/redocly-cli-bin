@@ -11,6 +11,6 @@
   "dependencies": {
     "esbuild": "0.28.2",
     "@redocly/cli": "2.85.0",
-    "@yao-pkg/pkg": "6.26.1"
+    "@yao-pkg/pkg": "6.26.3"
   }
 }
