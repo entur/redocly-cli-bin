@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.5.0](https://github.com/entur/redocly-cli-bin/compare/v1.4.0...v1.5.0) (2026-12-14)
+
+
+### Features
+
+* **deps:** Bump @redocly/cli from 2.76.0 to 2.85.0 ([#28](https://github.com/entur/redocly-cli-bin/issues/28)) ([825281a](https://github.com/entur/redocly-cli-bin/commit/825281a8a53d4fd0f3c1241044b33029d598c535))
+* **deps:** Bump @redocly/cli from 2.85.0 to 2.87.0 ([#32](https://github.com/entur/redocly-cli-bin/issues/32)) ([6fd996f](https://github.com/entur/redocly-cli-bin/commit/6fd996fa07dfe2a6b7032513db9064931a97e267))
+* **deps:** Bump @yao-pkg/pkg from 6.25.0 to 6.26.1 ([#29](https://github.com/entur/redocly-cli-bin/issues/29)) ([d12097c](https://github.com/entur/redocly-cli-bin/commit/d12097c6049f2a831870f30f0ef4f3db6c2baef8))
+* **deps:** Bump @yao-pkg/pkg from 6.26.1 to 6.26.3 ([#31](https://github.com/entur/redocly-cli-bin/issues/31)) ([b1f81e0](https://github.com/entur/redocly-cli-bin/commit/b1f81e0114470420f4852bb09da3ac6df39b7328))
+
 ## [1.4.0](https://github.com/entur/redocly-cli-bin/compare/v1.3.0...v1.4.0) (2026-11-16)
 
 
